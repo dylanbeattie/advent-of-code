@@ -1,0 +1,26 @@
+{
+	"version": "0.2.0",
+	"configurations": [
+		{
+			"name": "Run Rockstar",
+			"type": "node-terminal",
+			"request": "launch",
+			"command": "rockstar \"${file}\"",
+			"cwd": "${fileDirname}"
+		},
+		{
+			"name": "Run Rockstar < sample.txt",
+			"type": "node-terminal",
+			"request": "launch",
+			"command": "rockstar \"${file}\" < sample.txt",
+			"cwd": "${fileDirname}"
+		},
+		{
+			"name": "Run Rockstar < input.txt",
+			"type": "node-terminal",
+			"request": "launch",
+			"command": "rockstar \"${file}\" < input.txt",
+			"cwd": "${fileDirname}"
+		}
+	]
+}

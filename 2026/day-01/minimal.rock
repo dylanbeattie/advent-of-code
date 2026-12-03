@@ -1,0 +1,42 @@
+
+
+
+
+Listen to next_line
+Until next_line is empty
+	Increment inputs at next_line
+	Listen to next_line
+end
+
+Until inputs is empty
+	Let max_count be 0
+	For every key and value of inputs
+		If the value is higher than max_count
+			Let max_count be the value
+			Let id be the key
+		end
+	end
+	Destroy inputs at id
+	Cast id with 10
+	Rock sorted_ids with id
+end
+
+let index be 0
+let product be sorted_ids at index
+increment index
+let id be sorted_ids at index
+let product be id * product
+increment index
+let id be sorted_ids at index
+print id * product
+
+index is -1
+let index be sorted_ids with index
+
+let product be sorted_ids at index
+Tear index down
+Let id be sorted_ids at index
+Let product be id * product
+Tear index down
+Let id be sorted_ids at index
+print id * product
